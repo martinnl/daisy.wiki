@@ -33,7 +33,7 @@ You need:
 
 [Installation](Installation.md)
 
-[Getting started](Getting Started.md)
+[Getting started](Getting-Started.md)
 
 # Documentation
 
