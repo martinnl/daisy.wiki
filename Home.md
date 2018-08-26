@@ -1,14 +1,16 @@
 Welcome to the daisy wiki!
 
-Daisy is a framework for organizing IC design projects. Primarily is is built for Cadence Virtuoso but can be extended to almost any EDA software.
+Daisy is a framework for organizing IC design projects. Primarily it is built for Cadence Virtuoso but can be extended to almost any EDA software.
 
 The framework is built using many different programming languages and the features you can use is very dependant on your environment.
 
-At the core is a project mangement/organization framework were a master database is created containting [DDCs](ddc.md) for each subblock. Every user that wants to interact with the project can then create a work area containg private files as well as links to the master database.
+At the core is a project management/organization framework were a master database is created containing [DDCs](ddc.md) for each subblock. Every user that wants to interact with the project can then create a work area containing private files as well as links to the master database.
 
 Many scripts, clever shortcuts, etc. are included.
 
 We will expand this wiki!
+
+[Other interesting repos](Other repos)
 
 # Requirements
 You can use the parts of the framework that you need but we can give two examples.
