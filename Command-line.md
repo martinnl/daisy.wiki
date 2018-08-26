@@ -6,13 +6,13 @@ There are multiple shortcuts in Daisy to enable fast switching between important
 ### Directories
 | Command | Environment variable | Path | Status |
 | --- | --- | --- | --- |
-| cdwa | $WORKAREA | [Work area](paths.md#work-area) | |
+| cdwa | $WORKAREA | [Work area](Paths#work-area) | |
 | cdw  | | | |
 | cds  | $DAISYSIM | | |
 | cdo  | $DAISYSIM/ocean/ | | |
 | cdm  | $USERAREA/m/ | | |
 | cdr  | $DAISYSIM/results/ | | |
-| cdp  | $PROJAREA | | |
+| cdp  | $PROJAREA | [Project area](Paths#project-area) | |
 | cde  | | | 'cd `cdp wa \!*`' Not used now |
 | cdv  | | | 'cd `cdp pv \!*`' Not used now |
 | cds  | | | 'cd `cdp s \!*`' Not used now |
