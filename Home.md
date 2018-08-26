@@ -10,7 +10,7 @@ Many scripts, clever shortcuts, etc. are included.
 
 We will expand this wiki!
 
-[Other interesting repos](Other repos.md)
+[Other interesting repos](Other-Repos.md)
 
 # Requirements
 You can use the parts of the framework that you need but we can give two examples.
