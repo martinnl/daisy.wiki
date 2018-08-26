@@ -29,16 +29,16 @@ You need:
 
 # Getting started
 
-[Quick start](quickstart.md)
+[Quick start](Quickstart.md)
 
-[Installation](installation.md)
+[Installation](Installation.md)
 
-[Getting started](starting.md)
+[Getting started](Getting Started.md)
 
 # Documentation
 
-[Command line](command_line.md)
+[Command line](Command-line.md)
 
-[Important paths](paths.md)
+[Important paths](Paths.md)
 
-[DDCs](ddc.md)
+[DDCs](DDC.md)
