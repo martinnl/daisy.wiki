@@ -39,6 +39,8 @@ You need:
 
 [Command line](Command-line)
 
+[Available components](Components)
+
 [Important paths](Paths)
 
 [DDCs](DDC)
